@@ -31,6 +31,23 @@ export function AllProjectsModal({ isOpen, onClose }: AllProjectsModalProps) {
             live: "https://helios-ai-nine.vercel.app",
         },
         {
+            title: "MoEscope — Sparse Routing Systems Lab",
+            description:
+                "An open-source systems lab that captures real OLMoE routing, compiles expert assignments into grouped GEMM workloads, and publishes reproducible A100 measurements through an interactive Astro evidence explorer.",
+            technologies: ["Python", "Triton", "PyTorch", "OLMoE", "Astro"],
+            bgColor: "bg-[#38BDF8]",
+            github: "https://github.com/KingReaper6940/MoE-Scope",
+            live: "https://moescope.pages.dev/",
+        },
+        {
+            title: "RouteKernel — Sparse MoE Runtime",
+            description:
+                "An experimental sparse-MoE runtime that groups token work by expert, with custom Triton kernels validated on an NVIDIA A40 and WGSL compute shaders running through Vulkan on an AMD RX 6800.",
+            technologies: ["Python", "PyTorch", "Triton", "WGPU", "WGSL", "Vulkan"],
+            bgColor: "bg-[#14B8A6]",
+            github: "https://github.com/KingReaper6940/Route-kernel",
+        },
+        {
             title: "Terminal Arcade",
             badge: "🎮 HackPSU Spring 2026",
             description:

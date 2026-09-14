@@ -67,28 +67,27 @@ const projects = [
   },
   {
     index: "03",
-    title: "Helios.ai",
-    subtitle: "Extreme-weather early warning",
+    title: "MoEscope",
+    subtitle: "See how sparse routing becomes GPU work",
     description:
-      "A multi-model AI dashboard that turns live weather signals into severity-ranked, source-linked alerts across Pennsylvania cities.",
-    tags: ["GEMINI", "LEAFLET", "WEATHER DATA", "VERCEL"],
-    note: "GOOGLE DEVELOPER HACKATHON",
+      "An open-source systems lab that captures real OLMoE routing, compiles expert assignments into grouped GEMM workloads, and publishes reproducible A100 measurements through an interactive evidence explorer.",
+    tags: ["PYTHON", "TRITON", "OLMOE", "ASTRO"],
+    note: "A100 SYSTEMS LAB",
     links: [
-      { label: "Open project", href: "https://helios-ai-nine.vercel.app" },
-      { label: "Source", href: "https://github.com/KingReaper6940/Helios.ai", icon: true },
+      { label: "Open project", href: "https://moescope.pages.dev/" },
+      { label: "Source", href: "https://github.com/KingReaper6940/MoE-Scope", icon: true },
     ],
   },
   {
     index: "04",
-    title: "MoEscope",
-    subtitle: "Making mixture-of-experts routing inspectable",
+    title: "RouteKernel",
+    subtitle: "Making sparse MoE execution actually move",
     description:
-      "An inspectable MoE routing pipeline with invariant validation and deterministic expert histograms, including a real OLMoE routing event and an open systems journal.",
-    tags: ["PYTHON", "PYTORCH", "OLMOE", "ASTRO / MDX"],
-    note: "OPEN SYSTEMS JOURNAL",
+      "An experimental sparse-MoE runtime that groups token work by expert, with custom Triton kernels validated on an NVIDIA A40 and WGSL compute shaders running through Vulkan on an AMD RX 6800.",
+    tags: ["PYTHON", "PYTORCH / TRITON", "WGPU / WGSL", "CUDA + VULKAN"],
+    note: "CROSS-VENDOR GPU RUNTIME",
     links: [
-      { label: "Open project", href: "https://moescope.pages.dev/" },
-      { label: "Source", href: "https://github.com/rishabhsai/moescope", icon: true },
+      { label: "Source", href: "https://github.com/KingReaper6940/Route-kernel", icon: true },
     ],
   },
 ]
@@ -145,8 +144,8 @@ export function EditorialSections() {
             <h2>Proof, <em>not pitch decks.</em></h2>
           </div>
           <p>
-            Four systems from the current résumé: agent authorization, editor-native AI,
-            weather intelligence, and inspectable model routing.
+            Four systems across agent authorization, editor-native AI,
+            inspectable model behavior, and cross-vendor GPU execution.
           </p>
         </div>
 

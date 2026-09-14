@@ -1,0 +1,149 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[margin=0.46in,top=0.34in,bottom=0.34in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{microtype}
+\input{glyphtounicode}
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=cyan!75!blue,
+  linkcolor=black,
+  pdfauthor={Vrishn Viswa Sathyamoorthy},
+  pdftitle={VVS Resume}
+}
+\urlstyle{same}
+\pdfgentounicode=1
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\raggedbottom
+\raggedright
+
+\titleformat{\section}
+  {\fontsize{13.0}{13.2}\selectfont\bfseries\scshape}
+  {}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{6.8pt}{3.5pt}
+
+\newcommand{\eduentry}[4]{%
+  \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{#4}
+  \end{tabular*}\vspace{-0.7pt}
+}
+
+\newcommand{\project}[3]{%
+  \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1}\hspace{0.55em}--\hspace{0.55em}\textit{#2} & #3
+  \end{tabular*}\vspace{-2.0pt}
+}
+
+\newcommand{\experience}[4]{%
+  \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{#4}
+  \end{tabular*}\vspace{-2.0pt}
+}
+
+\newenvironment{resitems}{%
+  \begin{itemize}[leftmargin=1.05em,label=--,labelsep=0.45em,itemsep=0.75pt,topsep=1.8pt,parsep=0pt,partopsep=0pt]
+  \fontsize{9.85}{11.35}\selectfont
+}{\end{itemize}\vspace{-0.5pt}}
+
+\begin{document}
+
+\begin{center}
+  {\fontsize{23.0}{24.0}\selectfont\bfseries\scshape Vrishn Viswa Sathyamoorthy}\\[-0.5pt]
+  {\fontsize{10.0}{10.8}\selectfont
+  State College, PA\hspace{0.55em}$|$\hspace{0.55em}
+  \href{mailto:vms5663@psu.edu}{vms5663@psu.edu}\hspace{0.55em}$|$\hspace{0.55em}
+  \href{tel:+19148795242}{(914) 879-5242}\hspace{0.55em}$|$\hspace{0.55em}
+  \href{https://vrishn.com}{vrishn.com}\hspace{0.55em}$|$\hspace{0.55em}
+  \href{https://www.linkedin.com/in/vrishn-viswa-sathyamoorthy-5bb930281}{LinkedIn}\hspace{0.55em}$|$\hspace{0.55em}
+  \href{https://github.com/KingReaper6940}{GitHub}}
+\end{center}
+\vspace{-5.2pt}
+
+\section{Experience}
+{\fontsize{10.05}{11.4}\selectfont
+\experience{Perplexity AI}{State College, PA}{AI Expert Advisor Fellow}{Aug 2026 -- Present}
+\begin{resitems}
+  \item Selected for Perplexity's AI Expert Advisor Fellows Program to deploy Perplexity Computer with local small businesses, identify operational bottlenecks, and build workflows that reduce back-office friction.
+  \item Chosen for the Expert Advisor track to source and onboard businesses, connect owners' tools and data, automate recurring tasks, and train owners to run workflows independently.
+\end{resitems}
+\vspace{2.2pt}
+
+\experience{KreupAI Technologies LLC}{Dubai, UAE / Remote}{AI/ML Engineer Intern}{Jun 2026 -- Aug 2026}
+\begin{resitems}
+  \item Contributed to DaftarAI, an LLM-powered copilot supporting accounting questions and workflows within the DaftarAccounting platform.
+  \item Traced request flow across prompts, tool calls, APIs, and backend services, then implemented and tested improvements to behavior, execution reliability, and failure handling.
+\end{resitems}
+\vspace{2.2pt}
+
+\experience{Perplexity AI}{University Park, PA}{Campus Ambassador}{Aug 2025 -- Dec 2025}
+\begin{resitems}
+  \item Led product demonstrations, workshops, and campus outreach reaching \textbf{500+ engineering and computer science students} at Penn State.
+  \item Converted \textbf{20\%+ of workshop attendees} into active users by teaching practical AI search and technical research workflows.
+\end{resitems}
+}
+
+\section{Education}
+{\fontsize{10.1}{11.4}\selectfont
+\eduentry{The Pennsylvania State University}{University Park, PA}{Bachelor of Science in Artificial Intelligence Engineering}{Expected May 2028}
+\eduentry{Indian Institute of Technology Madras}{India / Remote}{Bachelor of Science in Data Science and Applications}{Expected May 2028}
+}
+
+\section{Technical Skills}
+{\fontsize{9.75}{11.1}\selectfont
+\textbf{Languages:} Python, Java, JavaScript/TypeScript, C\#, SQL, HTML/CSS\\[-1.1pt]
+\textbf{Frameworks:} React, Next.js, Vite, FastAPI, Node.js, Express\\[-1.1pt]
+\textbf{AI/ML:} PyTorch, Triton, OLMoE, MoE inference, OpenAI/Whisper APIs, RAG, LLM agent workflows\\[-1.1pt]
+\textbf{Tools/Platforms:} Git/GitHub, CUDA, Vulkan, wgpu/WGSL, PostgreSQL, Supabase, Vercel, Linux/CLI, VS Code API
+}
+
+\section{Technical Projects}
+{\fontsize{9.95}{11.3}\selectfont
+\project{MandatePass}{Next.js, FastAPI, PostgreSQL, OAuth/JWT, MCP}{}
+\begin{resitems}
+  \item Designed a runtime authorization protocol for AI agents using scoped user mandates, bound tokens, service metadata, and signed execution receipts.
+  \item Prototyped travel, procurement, and MCP flows plus a threat model covering impersonation, token replay, excessive permissions, counterparty spoofing, and payment escalation.
+\end{resitems}
+
+\project{Cursor Prompt Enhancer}{TypeScript, VS Code API, Node.js, OpenAI, Whisper}{}
+\begin{resitems}
+  \item Published a VS Code and Cursor extension for AI prompt rewriting and Whisper transcription, reaching \textbf{1.5k+ marketplace downloads}.
+  \item Built command-palette actions, configurable API endpoints, structured rewriting, cross-editor support, and resilient failure handling.
+\end{resitems}
+
+\project{Nova Home Assistant}{React, Vite, FastAPI, Python, OpenClaw, LLM APIs}{}
+\begin{resitems}
+  \item Built a voice-first home assistant that turns natural-language requests into contextual responses and executable tool actions.
+  \item Developed the React/Vite interface and FastAPI backend for voice processing, conversation state, routing, and OpenClaw home-automation workflows.
+\end{resitems}
+
+\project{\href{https://github.com/KingReaper6940/MoE-Scope}{MoEscope}}{Python, PyTorch, Triton, OLMoE, Astro/MDX}{Open-Source ML Systems Lab}
+\begin{resitems}
+  \item Completed an end-to-end MoE systems lab that captured \textbf{480 routing events} from a pinned OLMoE checkpoint, validated traces, and compiled dispatch rows and grouped-GEMM workloads.
+  \item Implemented PyTorch/Triton baselines and benchmarked \textbf{90 A100 workloads} (10,800 samples); the fastest tested Triton configurations reached \textbf{6.16$\times$} on balanced and \textbf{5.94$\times$} on random 128-token/top-2 cases.
+\end{resitems}
+
+\project{\href{https://github.com/KingReaper6940/Route-kernel}{RouteKernel}}{Python, PyTorch, Triton, WGSL/wgpu, Vulkan, CUDA}{v1.0}
+\begin{resitems}
+  \item Released a sparse MoE runtime with linear top-k routing, a reusable route compiler, grouped expert execution, weighted merging, benchmarks, correctness gates, and profiling.
+  \item Validated custom WGSL/Vulkan kernels on an RX 6800 and Triton FP32/FP16/BF16 on an A40; Triton beat grouped PyTorch in \textbf{7 of 8} FP16 cases with up to a \textbf{1.63$\times$ median speedup}.
+\end{resitems}
+}
+
+\section{Honors \& Interests}
+{\fontsize{9.8}{11.1}\selectfont
+\textbf{Honors:} Penn State College of Engineering Scholar\\[-1.1pt]
+\textbf{Interests:} Consumer Tech \& Hardware, Precious Metals, Pok\'emon Cards, Gaming, Golf, Hiking
+}
+
+\end{document}
