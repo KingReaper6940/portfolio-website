@@ -22,15 +22,6 @@ export function ExperienceSection() {
       icon: "/amd-header-logo.svg",
       showIcon: true,
     },
-    {
-      period: "2024 - Present",
-      title: "Founder & Operator",
-      company: "Independent E-commerce Venture",
-      description:
-        "Founded and scaled an e-commerce venture from concept to $30,000+ in revenue, managing end-to-end operations. Established supplier relationships with 10+ vendors, reducing cost-per-unit by 20%+ while maintaining 35%+ profit margins.",
-      icon: null,
-      showIcon: false,
-    },
   ]
 
   return (
@@ -42,8 +33,7 @@ export function ExperienceSection() {
               Take a look at my <span className="bg-[#6366F1] text-white px-3 py-1 inline-block">experience</span>
             </h2>
             <p className="text-gray-400 mb-8 md:mb-10 leading-relaxed text-base md:text-lg">
-              From founding e-commerce ventures to representing AI companies on campus, I bring a unique blend of entrepreneurial
-              spirit and technical expertise to every project.
+              I’ve worked with AI tools in workshops and technical programs.
             </p>
             <a href="/VVS%20resume.pdf" download="VVS resume.pdf">
               <Button className="bg-white text-black hover:bg-gray-100 hover:scale-105 rounded-lg py-5 px-8 md:py-[22px] md:px-[62px] text-base md:text-lg font-semibold h-auto w-full sm:w-auto sm:min-w-[240px] transition-all">

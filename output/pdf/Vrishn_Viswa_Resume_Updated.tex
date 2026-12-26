@@ -9,7 +9,10 @@
 \usepackage{hyperref}
 \usepackage{xcolor}
 \usepackage{microtype}
-\input{glyphtounicode}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
 
 \hypersetup{
   colorlinks=true,
@@ -19,7 +22,6 @@
   pdftitle={VVS Resume}
 }
 \urlstyle{same}
-\pdfgentounicode=1
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\tabcolsep}{0pt}
@@ -64,7 +66,7 @@
   State College, PA\hspace{0.55em}$|$\hspace{0.55em}
   \href{mailto:vms5663@psu.edu}{vms5663@psu.edu}\hspace{0.55em}$|$\hspace{0.55em}
   \href{tel:+19148795242}{(914) 879-5242}\hspace{0.55em}$|$\hspace{0.55em}
-  \href{https://vrishn.com}{vrishn.com}\hspace{0.55em}$|$\hspace{0.55em}
+  \href{https://vrishnviswa.com}{vrishnviswa.com}\hspace{0.55em}$|$\hspace{0.55em}
   \href{https://www.linkedin.com/in/vrishn-viswa-sathyamoorthy-5bb930281}{LinkedIn}\hspace{0.55em}$|$\hspace{0.55em}
   \href{https://github.com/KingReaper6940}{GitHub}}
 \end{center}
@@ -72,13 +74,6 @@
 
 \section{Experience}
 {\fontsize{10.05}{11.4}\selectfont
-\experience{Perplexity AI}{State College, PA}{AI Expert Advisor Fellow}{Aug 2026 -- Present}
-\begin{resitems}
-  \item Selected for Perplexity's AI Expert Advisor Fellows Program to deploy Perplexity Computer with local small businesses, identify operational bottlenecks, and build workflows that reduce back-office friction.
-  \item Chosen for the Expert Advisor track to source and onboard businesses, connect owners' tools and data, automate recurring tasks, and train owners to run workflows independently.
-\end{resitems}
-\vspace{2.2pt}
-
 \experience{KreupAI Technologies LLC}{Dubai, UAE / Remote}{AI/ML Engineer Intern}{Jun 2026 -- Aug 2026}
 \begin{resitems}
   \item Contributed to DaftarAI, an LLM-powered copilot supporting accounting questions and workflows within the DaftarAccounting platform.
@@ -115,9 +110,9 @@
   \item Prototyped travel, procurement, and MCP flows plus a threat model covering impersonation, token replay, excessive permissions, counterparty spoofing, and payment escalation.
 \end{resitems}
 
-\project{Cursor Prompt Enhancer}{TypeScript, VS Code API, Node.js, OpenAI, Whisper}{}
+\project{Cursor Prompt Enhancer + Speech}{TypeScript, VS Code API, Node.js, OpenAI, Whisper}{}
 \begin{resitems}
-  \item Published a VS Code and Cursor extension for AI prompt rewriting and Whisper transcription, reaching \textbf{1.5k+ marketplace downloads}.
+  \item Reached \textbf{7.4K downloads} on Open VSX for Cursor Prompt Enhancer and \textbf{7K combined downloads and installs} across Open VSX and the VS Code Marketplace for Cursor for Speech.
   \item Built command-palette actions, configurable API endpoints, structured rewriting, cross-editor support, and resilient failure handling.
 \end{resitems}
 
@@ -139,6 +134,12 @@
   \item Validated custom WGSL/Vulkan kernels on an RX 6800 and Triton FP32/FP16/BF16 on an A40; Triton beat grouped PyTorch in \textbf{7 of 8} FP16 cases with up to a \textbf{1.63$\times$ median speedup}.
 \end{resitems}
 }
+
+\section{Open Source}
+\begin{resitems}
+  \item Submitted \textbf{25 pull requests across 10 repositories}, including fixes for project ID resolution in \href{https://github.com/googleapis/python-aiplatform/pull/7380}{Google Cloud AI}, request isolation in \href{https://github.com/Azure/azure-functions-python-library/pull/386}{Azure Functions}, and circular configurations in \href{https://github.com/google/ml_collections/pull/90}{Google ML Collections}.
+  \item Merged contributions to petl: corrected SQL integer inference (\href{https://github.com/petl-developers/petl/pull/880}{\#880}) and removed obsolete Python 2 code (\href{https://github.com/petl-developers/petl/pull/881}{\#881}, \href{https://github.com/petl-developers/petl/pull/878}{\#878}).
+\end{resitems}
 
 \section{Honors \& Interests}
 {\fontsize{9.8}{11.1}\selectfont

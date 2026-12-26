@@ -18,7 +18,7 @@ export function PortfolioSection() {
     {
       title: "Cursor Prompt Enhancer",
       description:
-        "Published VS Code/Cursor extension suite with 380+ downloads on Open VSX. Uses AI to refine developer prompts in real-time with 4.8+ star rating.",
+        "Rewrite prompts without leaving your editor. 7.4K downloads on Open VSX.",
       tag: "Published Product",
       bgColor: "bg-[#8B5CF6]",
       github: "https://github.com/KingReaper6940/CursorEnhancer",

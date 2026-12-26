@@ -1,4 +1,4 @@
-import { Mail, Code, Brain, Database, Rocket, ShoppingCart } from 'lucide-react'
+import { Mail, Code, Brain, Database, Rocket } from 'lucide-react'
 import { Button } from "@/components/ui/button"
 
 export function ServicesSection() {
@@ -26,12 +26,6 @@ export function ServicesSection() {
       description: "End-to-end product lifecycle management from ideation to deployment, with published extensions on VS Code Marketplace.",
       icon: Rocket,
       color: "bg-[#FF6B7A]",
-    },
-    {
-      title: "E-commerce & Business",
-      description: "Strategic market research, supplier management, and scaling ventures to $30,000+ revenue with optimized profit margins.",
-      icon: ShoppingCart,
-      color: "bg-[#F59E0B]",
     },
   ]
 

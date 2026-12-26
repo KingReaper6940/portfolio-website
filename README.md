@@ -1,6 +1,6 @@
 # Portfolio Website - Vrishn Viswa Sathyamoorthy
 
-A modern, professional portfolio website showcasing my work as a software developer, entrepreneur, and AI/ML enthusiast. Built with Next.js and featuring a bold, contemporary design with smooth animations and comprehensive project showcases.
+My projects, open-source contributions and experience. Built with Next.js and TypeScript.
 
 [![Built with Next.js](https://img.shields.io/badge/Built%20with-Next.js-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -28,7 +28,8 @@ A modern, professional portfolio website showcasing my work as a software develo
 
 #### 🏆 Featured Projects
 Showcasing top projects including:
-- **Cursor Prompt Enhancer** - Published VS Code extension with 380+ downloads
+- **Cursor Prompt Enhancer** - 7.4K downloads on Open VSX
+- **Cursor for Speech** - 7K combined downloads and installs across Open VSX and the VS Code Marketplace
 - **Aura** - Award-winning mental health chatbot (Gemini API Competition)
 - **Nova Home Assistant** - In-home AI voice assistant built with React and FastAPI
 

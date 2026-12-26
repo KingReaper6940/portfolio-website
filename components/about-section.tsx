@@ -23,31 +23,18 @@ export function AboutSection() {
               Who's behind all this <span className="bg-[#2F81F7] text-white px-3 py-1 inline-block">innovation?</span>
             </h2>
             <p className="text-gray-600 text-base md:text-lg leading-relaxed">
-              I'm Vrishn Viswa Sathyamoorthy, a computer science student passionate about building
-              AI-powered solutions and entrepreneurial ventures. Currently pursuing dual degrees
-              at Penn State and IIT Madras.
+              I’m Vrishn Viswa Sathyamoorthy. I study AI engineering at Penn State and data science at IIT Madras.
             </p>
           </div>
 
           <div className="space-y-6">
             <div className="flex gap-4 items-start">
-              <div className="w-5 h-5 bg-[#6366F1] border-2 border-black rounded-[5px] flex-shrink-0 mt-1"></div>
-              <div>
-                <h3 className="text-lg md:text-xl font-bold mb-2">$30,000+ in E-commerce Revenue</h3>
-                <p className="text-gray-600 text-sm md:text-base">
-                  Founded and scaled an independent e-commerce venture with 35%+ profit margins
-                  through strategic market research and supplier negotiations.
-                </p>
-              </div>
-            </div>
-
-            <div className="flex gap-4 items-start">
               <div className="w-5 h-5 bg-[#FF6B7A] border-2 border-black rounded-[5px] flex-shrink-0 mt-1"></div>
               <div>
                 <h3 className="text-lg md:text-xl font-bold mb-2">Published AI Tools</h3>
                 <p className="text-gray-600 text-sm md:text-base">
-                  Built and published VS Code/Cursor extensions with 360+ downloads, including
-                  AI-powered prompt enhancers and voice-to-text coding functionality.
+                  Cursor Prompt Enhancer reached 7.4K downloads on Open VSX. Cursor for Speech reached
+                  7K combined downloads and installs across Open VSX and the VS Code Marketplace.
                 </p>
               </div>
             </div>
